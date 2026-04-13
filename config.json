@@ -1,0 +1,14 @@
+{
+    "screenWidth": 1280,
+    "screenHeight": 720,
+    "brickRows": 5,
+    "brickCols": 10,
+    "brickWidth": 113,
+    "brickHeight": 20,
+    "brickSpacing": 5,
+    "ballRadius": 8,
+    "maxLives": 3,
+    "paddleSpeed": 12,
+    "ballSpeedX": 7,
+    "ballSpeedY": -7
+}

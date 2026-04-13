@@ -1,0 +1,4 @@
+C:/Users/13691/Desktop/breakout_game/CMakeFiles/game.dir
+C:/Users/13691/Desktop/breakout_game/CMakeFiles/test.dir
+C:/Users/13691/Desktop/breakout_game/CMakeFiles/edit_cache.dir
+C:/Users/13691/Desktop/breakout_game/CMakeFiles/rebuild_cache.dir
